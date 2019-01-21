@@ -1,3 +1,7 @@
+X11のアクセスを許可する
+```
+xhost + 127.0.0.1
+```
 コンテナのbashを起動する
 ```
 docker exec -it go-scheme bash
