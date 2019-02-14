@@ -6,7 +6,7 @@ web_wasm.go  webapi.go  webapi_test.go
 ./lisp_wasm_main.go:19:2: undefined: web.StartWebAseembly
 [kunohi@centos7-dev-docker src]$ 
 ```
-で解決
+以下で解決
 ```
 [kunohi@centos7-dev-docker src]$ mv web/web_wasm.go web/wasm.go
 [kunohi@centos7-dev-docker src]$ go run lisp_wasm_main.go 
