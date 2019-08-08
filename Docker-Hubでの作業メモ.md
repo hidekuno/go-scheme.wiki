@@ -1,8 +1,8 @@
-docker hubに登録していない場合
+docker hubに登録していない場合はビルド
 ```
 docker build --tag=go-scheme --file=Dockerfile .
 ```
-している場合
+している場合はリポジトリからpull
 ```
 docker pull hidekuno/go-scheme
 ```
