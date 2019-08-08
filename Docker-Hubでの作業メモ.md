@@ -1,0 +1,14 @@
+docker hubに登録していない場合
+```
+docker build --tag=go-scheme --file=Dockerfile .
+```
+している場合
+```
+docker pull hidekuno/go-scheme
+```
+イメージが出来た後の手順
+```
+docker run -i --name go-scheme -e DISPLAY=172.16.43.12:0.0 hidekuno/go-scheme /root/go-scheme/src/lisp_draw_main
+docker restart go-scheme
+docker exec -it -e DISPLAY=172.16.43.12:0.0 go-scheme /root/go-scheme/src/lisp_draw_main
+```
