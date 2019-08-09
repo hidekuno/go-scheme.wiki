@@ -12,3 +12,10 @@ docker run -i --name go-scheme -e DISPLAY=172.16.43.12:0.0 hidekuno/go-scheme /r
 docker restart go-scheme
 docker exec -it -e DISPLAY=172.16.43.12:0.0 go-scheme /root/go-scheme/src/lisp_draw_main
 ```
+サンプルプログラムの動かし方
+```
+(load-file "/root/go-scheme/examples/sicp/abstract-data.scm")
+(load-file "/root/go-scheme/examples/sicp/painter.scm")
+(load-file "/root/go-scheme/examples/sicp/wave.scm")
+((square-limit wave 4) frame)
+```
