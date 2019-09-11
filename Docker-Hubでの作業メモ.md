@@ -26,3 +26,8 @@ docker start go-scheme
 (load-file "/root/go-scheme/examples/sicp/wave.scm")
 ((square-limit wave 4) frame)
 ```
+
+local build
+```
+docker build --target=go-scheme -t hidekuno/go-scheme --file=Dockerfile .
+```
