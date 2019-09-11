@@ -30,4 +30,10 @@ docker start go-scheme
 local build
 ```
 docker build --target=go-scheme -t hidekuno/go-scheme --file=Dockerfile .
+docker login
+docker push hidekuno/go-scheme
+docker logout
+docker run -it --name go-scheme hidekuno/go-scheme /root/lisp_main
+docker run -it --name go-scheme -e DISPLAY=172.16.43.12:0.0 hidekuno/go-scheme /root/lisp_draw_main
+docker run -it --name go-scheme -e DISPLAY=docker.for.mac.localhost:0 hidekuno/go-scheme /root/lisp_draw_main
 ```
