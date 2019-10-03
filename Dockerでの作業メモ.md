@@ -19,14 +19,6 @@ docker run -i --name go-scheme -e DISPLAY=172.16.43.12:0.0 hidekuno/go-scheme /r
 docker start go-scheme
 ```
 
-サンプルプログラムの動かし方
-```
-(load-file "/root/go-scheme/examples/sicp/abstract-data.scm")
-(load-file "/root/go-scheme/examples/sicp/painter.scm")
-(load-file "/root/go-scheme/examples/sicp/wave.scm")
-((square-limit wave 4) frame)
-```
-
 local build
 ```
 docker build --target=go-scheme -t hidekuno/go-scheme --file=Dockerfile .
