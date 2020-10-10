@@ -6,7 +6,7 @@ export 'GOPATH=$HOME/go' >> ~/.bash_profile
 go version
 go get github.com/rogpeppe/godef
 go get -u github.com/nsf/gocode
-go get github.com/golang/lint/golint
+go get golang.org/x/lint/golint
 go get github.com/kisielk/errcheck
 brew install emacs
 brew install cask
