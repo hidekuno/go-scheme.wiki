@@ -20,3 +20,7 @@ vi ~/.emacs.d/init.el
 ```
 (setq scheme-program-name "~/bin/lisp")
 ```
+ubuntuでのコード補完機能のインストール
+```
+sudo apt install elpa-go-autocomplete
+```
